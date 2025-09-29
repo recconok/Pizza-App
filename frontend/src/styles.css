@@ -1,0 +1,172 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.navbar .logo {
+  height: 50px;
+}
+
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 1.2em;
+}
+
+.navbar .shopping-cart button {
+  background-color: #ffa500;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* Common container for pages */
+.home-container, .order-container, .build-container {
+  padding: 20px;
+}
+
+/* Order Pizza styles */
+.pizza-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.pizza-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.type-indicator {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.veg {
+  background-color: green;
+  border: 1px solid darkgreen;
+}
+
+.nonveg {
+  background-color: red;
+  border: 1px solid darkred;
+}
+
+.pizza-content {
+  display: flex;
+  gap: 20px;
+}
+
+.pizza-content .details {
+  flex: 1;
+}
+
+.pizza-content .image-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pizza-content img {
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.add-to-cart-btn {
+  background-color: #ffa500;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+/* Build Pizza styles */
+.ingredients-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ingredient-item {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.ingredient-item img {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+}
+
+.ingredient-item span {
+  flex: 1;
+}
+
+.ingredient-item input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+
+.total-cost-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+}
+
+.build-btn {
+  background-color: #ffa500;
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+/* Home Page styles */
+.section-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.content-left {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.image-right {
+  flex-shrink: 0;
+}
+
+.image-right img {
+  max-width: 300px;
+  height: auto;
+}

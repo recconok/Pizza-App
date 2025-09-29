@@ -1,0 +1,41 @@
+<!-- <nav class="navbar">
+  <div class="logo-container">
+    <img src="PizzeriaLogo.png" alt="Pizzeria Logo" class="logo">
+  </div>
+  <div class="nav-links">
+    <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/order" routerLinkActive="active">Order Pizza</a>
+    <a routerLink="/build" routerLinkActive="active">Build Ur Pizza</a>
+  </div>
+  <div class="shopping-cart">
+    <button (click)="viewCart()">Shopping cart</button>
+  </div>
+</nav>
+<!-- frontend\src\assets\images\PizzeriaLogo.png -->
+<!-- <main>
+  <router-outlet></router-outlet>
+</main>
+<app-cart-summary *ngIf="showCart" (close)="closeCart()"></app-cart-summary> --> -->
+<nav class="navbar">
+  <div class="logo-container">
+    <span class="pizzeria-text">Pizzeria</span>
+    <img src="PizzeriaLogo.png" alt="Pizzeria Logo" class="logo">
+  </div>
+  <div class="nav-links">
+     <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/order" routerLinkActive="active">Order Pizza</a>
+    <a routerLink="/build" routerLinkActive="active">Build Ur Pizza</a>
+  </div>
+  <div class="shopping-cart">
+    <button (click)="viewCart()">
+      <img src="shopping-cart.png" alt="Shopping Cart Icon" class="cart-icon">
+      Shopping cart
+    </button>
+  </div>
+</nav>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<app-cart-summary *ngIf="showCart" (close)="closeCart()"></app-cart-summary>

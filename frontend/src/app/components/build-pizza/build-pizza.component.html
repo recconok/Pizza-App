@@ -1,0 +1,17 @@
+<div class="build-container">
+  <p>Pizzeria now gives you options to build your own pizza. Customize your pizza by choosing ingredients from the list given below</p>
+  
+  <div class="ingredients-list">
+    <div *ngFor="let ingredient of ingredients" class="ingredient-item">
+      <img [src]="ingredient.image" [alt]="ingredient.tname">
+      <span>{{ ingredient.tname }}</span>
+      <span>₹{{ ingredient.price }}</span>
+      <input type="checkbox" (change)="toggleIngredient(ingredient, $event)">
+    </div>
+  </div>
+
+  <div class="total-cost-section">
+    <span>Total Cost: {{ totalCost }}</span>
+    <button class="build-btn" (click)="buildPizza()">Build Ur Pizza</button>
+  </div>
+</div>

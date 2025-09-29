@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pizzeria-text {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.logo {
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2em;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  border-bottom: 2px solid #ffa500;
+}
+
+.shopping-cart button {
+  display: flex;
+  align-items: center;
+  background-color: #ffa500;
+  color: #000;
+  border: 1px solid #ffa500;
+  padding: 8px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1em;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.shopping-cart button:hover {
+  background-color: #e59400;
+}
+
+.cart-icon {
+  height: 20px;
+  margin-right: 8px;
+}

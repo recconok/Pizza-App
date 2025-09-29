@@ -1,0 +1,20 @@
+<div class="order-container">
+  <div *ngFor="let pizza of pizzas" class="pizza-card">
+    <div class="pizza-header">
+      <span class="type-indicator" [ngClass]="{'veg': pizza.type === 'veg', 'nonveg': pizza.type === 'nonveg'}"></span>
+      <h3>{{ pizza.name }}</h3>
+    </div>
+    <div class="pizza-content">
+      <div class="details">
+        <p class="description">{{ pizza.description }}</p>
+        <p><strong>Ingredients:</strong> {{ pizza.ingredients.join(', ') }}</p>
+        <p><strong>Toppings:</strong> {{ pizza.topping.join(', ') }}</p>
+        <p class="price">₹{{ pizza.price }}</p>
+      </div>
+      <div class="image-section">
+        <img [src]="pizza.image" [alt]="pizza.name">
+        <button class="add-to-cart-btn" (click)="addToCart(pizza)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
